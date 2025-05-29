@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Information Table</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+        table {
+            width: 80%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        table, th, td {
+            border: 1px solid black;
+        }
+        th, td {
+            padding: 10px;
+            text-align: center;
+        }
+        th {
+            background-color: #f2f2f2;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Student Information Table</h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Sr. No.</th>
+                <th>Name</th>
+                <th>Roll No.</th>
+                <th>USN</th>
+                <th>Email ID</th>
+                
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>1</td>
+                <td>Bhavani M Bellary</td>
+                <td>846</td>
+                <td>01fe24bme119</td>
+                <td>01fe24bme119@kletech.ac.in</td>
+                
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>Vinay G Javalagi</td>
+                <td>829</td>
+                <td>01fe24bme101</td>
+                <td>01fe24bme101@kletech.ac.in</td>
+                
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>Rakesh M Hebsur</td>
+                <td>804</td>
+                <td>01fe24bme073</td>
+                <td>01fe24bme073@kletech.ac.in</td>
+                
+            </tr>
+            <tr>
+                <td>4</td>
+                <td>Darshan</td>
+                <td>8</td>
+                <td>01fe24bme</td>
+                <td>01fe24bme@kletech.ac.in</td>
+                
+            </tr>
+            <tr>
+               
+            </tr>
+        </tbody>
+    </table>
+
+</body>
+</html>
