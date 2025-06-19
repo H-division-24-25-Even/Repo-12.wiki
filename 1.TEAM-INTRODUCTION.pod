@@ -70,8 +70,8 @@
                 <td>4</td>
                 <td>Darshan</td>
                 <td>834</td>
-                <td>01fe24bme</td>
-                <td>01fe24bme@kletech.ac.in</td>
+                <td>01fe24bme107</td>
+                <td>01fe24bme107@kletech.ac.in</td>
                 
             </tr>
             <tr>
